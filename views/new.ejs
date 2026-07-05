@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Post</title>
+<link rel="stylesheet" href="/new.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="post-card">
+
+            <div class="card-header">
+                <h2>📸 Create New Post</h2>
+                <p>Share your thoughts with everyone</p>
+            </div>
+
+            <form method="POST" action="/posts">
+
+                <div class="form-group">
+
+                    <label for="username">Username</label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Enter your username"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="content">Post Content</label>
+
+                    <textarea
+                        id="content"
+                        name="content"
+                        placeholder="What's on your mind?"
+                        required></textarea>
+
+                </div>
+
+                <div class="button-group">
+
+                    <button type="submit" class="submit-btn">
+                        🚀 Publish Post
+                    </button>
+
+                    <a href="/posts" class="back-btn">
+                        ⬅ Back
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

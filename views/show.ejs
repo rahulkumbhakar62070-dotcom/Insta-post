@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Details</title>
+    <link rel="stylesheet" href="/show.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="post-card">
+
+            <div class="header">
+                <h2>📸 Instagram Post</h2>
+                <p>Post ID: <span><%= post.id %></span></p>
+            </div>
+
+            <div class="image-section">
+                <img src="<%= post.img %>" alt="Post Image">
+            </div>
+
+            <div class="content">
+
+                <h3>@<%= post.username %></h3>
+
+                <div class="info">
+                    <h4>📝 Content</h4>
+                    <p><%= post.content %></p>
+                </div>
+
+                <div class="stats">
+
+                    <div class="box">
+                        ❤️
+                        <h3><%= post.like %></h3>
+                        <p>Likes</p>
+                    </div>
+
+                    <div class="box">
+                        💬
+                        <h3><%= post.comment %></h3>
+                        <p>Comments</p>
+                    </div>
+
+                </div>
+
+                <div class="buttons">
+                    <a href="/posts">⬅ Back to Posts</a>
+                    <a href="/posts/<%= post.id %>/edit">✏ Edit</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

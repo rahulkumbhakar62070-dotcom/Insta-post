@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#edf2fb,#d7e3fc);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.container{
+    width:100%;
+    max-width:650px;
+}
+
+.post-card{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+    transition:.3s;
+}
+
+.post-card:hover{
+    transform:translateY(-5px);
+}
+
+.card-header{
+    background:linear-gradient(135deg,#0095f6,#0077cc);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.card-header h2{
+    font-size:30px;
+    margin-bottom:8px;
+}
+
+.card-header p{
+    opacity:.9;
+}
+
+form{
+    padding:30px;
+}
+
+.form-group{
+    margin-bottom:25px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+    color:#333;
+}
+
+input,
+textarea{
+    width:100%;
+    border:2px solid #ddd;
+    border-radius:12px;
+    padding:14px;
+    font-size:16px;
+    outline:none;
+    transition:.3s;
+}
+
+input{
+    height:50px;
+}
+
+textarea{
+    min-height:180px;
+    resize:vertical;
+}
+
+input:focus,
+textarea:focus{
+    border-color:#0095f6;
+    box-shadow:0 0 8px rgba(0,149,246,.25);
+}
+
+.button-group{
+    display:flex;
+    gap:15px;
+    margin-top:10px;
+}
+
+.submit-btn,
+.back-btn{
+    flex:1;
+    border:none;
+    border-radius:10px;
+    padding:14px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    text-decoration:none;
+    text-align:center;
+    transition:.3s;
+}
+
+.submit-btn{
+    background:#28a745;
+    color:white;
+}
+
+.submit-btn:hover{
+    background:#218838;
+}
+
+.back-btn{
+    background:#6c757d;
+    color:white;
+}
+
+.back-btn:hover{
+    background:#5a6268;
+}
+
+/* ===========================
+        Tablet
+=========================== */
+
+@media(max-width:768px){
+
+    body{
+        padding:20px;
+    }
+
+    .button-group{
+        flex-direction:column;
+    }
+
+}
+
+/* ===========================
+        Mobile
+=========================== */
+
+@media(max-width:480px){
+
+    body{
+        padding:12px;
+    }
+
+    .card-header{
+        padding:20px;
+    }
+
+    .card-header h2{
+        font-size:24px;
+    }
+
+    form{
+        padding:20px;
+    }
+
+    input,
+    textarea{
+        font-size:15px;
+    }
+
+    textarea{
+        min-height:150px;
+    }
+
+    .submit-btn,
+    .back-btn{
+        width:100%;
+        padding:12px;
+        font-size:15px;
+    }
+
+}
